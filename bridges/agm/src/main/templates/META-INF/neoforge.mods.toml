@@ -6,7 +6,7 @@ license="${mod_license}"
 modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
-authors="nfx"
+authors="Chunkworks"
 description='''
 Lets mobs use Another Gun Mod's guns natively through the Ranged Weapons
 protocol: the gun mod's own bullets, ammunition and effects.

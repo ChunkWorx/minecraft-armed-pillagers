@@ -1,6 +1,6 @@
 /*
  * Armed Pillagers - pillagers that carry firearms and know how to use them.
- * Copyright (C) 2026 Rusty Shackleford and nfx
+ * Copyright (C) 2026 Chunkworks
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 package com.nfx.armedpillagers.mixin;
